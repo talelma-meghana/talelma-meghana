@@ -94,6 +94,8 @@ View the live [contribution calendar and activity](https://github.com/talelma-me
 
 [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=talelma-meghana&layout=compact&hide_border=true&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff)](https://github.com/talelma-meghana?tab=repositories)
 
+[![Contribution streak](https://streak-stats.demolab.com?user=talelma-meghana&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E)](https://github.com/talelma-meghana)
+
 [![Contribution activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=talelma-meghana&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area=true&hide_border=true)](https://github.com/talelma-meghana)
 
 </div>
